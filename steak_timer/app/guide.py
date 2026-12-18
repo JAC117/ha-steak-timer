@@ -49,15 +49,15 @@ def safety_note(fahrenheit: bool = False) -> str:
 def fmt_temp(celsius: float, fahrenheit: bool = False) -> str:
     """Format an absolute temperature."""
     if fahrenheit:
-        return f"{round(celsius * 9 / 5 + 32)} °F"
-    return f"{round(celsius)} °C"
+        return f"{round(celsius * 9 / 5 + 32)}\u00a0°F"
+    return f"{round(celsius)}\u00a0°C"
 
 
 def fmt_temp_delta(celsius: float, fahrenheit: bool = False) -> str:
     """Format a temperature difference."""
     if fahrenheit:
-        return f"{round(celsius * 9 / 5)} °F"
-    return f"{round(celsius)} °C"
+        return f"{round(celsius * 9 / 5)}\u00a0°F"
+    return f"{round(celsius)}\u00a0°C"
 
 
 def fmt_clock(seconds: float | None) -> str:
@@ -74,14 +74,15 @@ def fmt_clock(seconds: float | None) -> str:
 
 def fmt_human(seconds: float) -> str:
     """Format seconds for reading aloud: '45 s', '3 min 30 s', '1 h 20 min'."""
+    nb = "\u00a0"  # keep numbers and units together when text wraps
     total = int(round(seconds))
     if total < 60:
-        return f"{total} s"
+        return f"{total}{nb}s"
     hours, rem = divmod(total, 3600)
     minutes, secs = divmod(rem, 60)
     if hours:
-        return f"{hours} h {minutes} min" if minutes else f"{hours} h"
-    return f"{minutes} min {secs} s" if secs else f"{minutes} min"
+        return f"{hours}{nb}h {minutes}{nb}min" if minutes else f"{hours}{nb}h"
+    return f"{minutes}{nb}min {secs}{nb}s" if secs else f"{minutes}{nb}min"
 
 
 def _r5(seconds: float) -> int:

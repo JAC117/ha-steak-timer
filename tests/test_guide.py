@@ -8,7 +8,7 @@ import sys
 
 import pytest
 
-sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "custom_components" / "steak_timer"))
+sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "steak_timer" / "app"))
 
 from guide import (  # noqa: E402
     CUTS,
@@ -102,11 +102,11 @@ def test_formatting():
     assert fmt_clock(0) == "0:00"
     assert fmt_clock(59.2) == "1:00"
     assert fmt_clock(3725) == "1:02:05"
-    assert fmt_human(45) == "45 s"
-    assert fmt_human(210) == "3 min 30 s"
-    assert fmt_human(4800) == "1 h 20 min"
-    assert fmt_temp(56) == "56 °C"
-    assert fmt_temp(56, True) == "133 °F"
+    assert fmt_human(45) == "45\u00a0s"
+    assert fmt_human(210) == "3\u00a0min 30\u00a0s"
+    assert fmt_human(4800) == "1\u00a0h 20\u00a0min"
+    assert fmt_temp(56) == "56\u00a0°C"
+    assert fmt_temp(56, True) == "133\u00a0°F"
 
 
 def test_bad_input():
