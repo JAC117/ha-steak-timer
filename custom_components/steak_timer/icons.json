@@ -1,0 +1,83 @@
+{
+  "entity": {
+    "select": {
+      "cut": {
+        "default": "mdi:food-steak"
+      },
+      "doneness": {
+        "default": "mdi:thermometer-lines"
+      },
+      "method": {
+        "default": "mdi:grill"
+      },
+      "flip_style": {
+        "default": "mdi:swap-vertical"
+      }
+    },
+    "number": {
+      "thickness": {
+        "default": "mdi:arrow-expand-vertical"
+      }
+    },
+    "button": {
+      "start": {
+        "default": "mdi:play"
+      },
+      "next_step": {
+        "default": "mdi:skip-next"
+      },
+      "pause_resume": {
+        "default": "mdi:play-pause"
+      },
+      "stop": {
+        "default": "mdi:stop"
+      }
+    },
+    "sensor": {
+      "status": {
+        "default": "mdi:food-steak",
+        "state": {
+          "cooking": "mdi:fire",
+          "paused": "mdi:pause-circle-outline",
+          "resting": "mdi:timer-sand",
+          "done": "mdi:silverware-fork-knife"
+        }
+      },
+      "current_step": {
+        "default": "mdi:format-list-numbered"
+      },
+      "countdown": {
+        "default": "mdi:timer-outline"
+      },
+      "step_ends": {
+        "default": "mdi:clock-end"
+      },
+      "finish_time": {
+        "default": "mdi:clock-check-outline"
+      },
+      "pull_temperature": {
+        "default": "mdi:thermometer-chevron-down"
+      },
+      "total_time": {
+        "default": "mdi:progress-clock"
+      },
+      "cooking_guide": {
+        "default": "mdi:book-open-variant"
+      }
+    }
+  },
+  "services": {
+    "start": {
+      "service": "mdi:play"
+    },
+    "next_step": {
+      "service": "mdi:skip-next"
+    },
+    "pause_resume": {
+      "service": "mdi:play-pause"
+    },
+    "stop": {
+      "service": "mdi:stop"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+start:
+  fields:
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: steak_timer
+    cut:
+      selector:
+        select:
+          translation_key: cut
+          options:
+            - scotch_fillet
+            - porterhouse
+            - eye_fillet
+            - rump
+            - t_bone
+            - tomahawk
+            - picanha
+            - flank
+            - skirt
+            - hanger
+    thickness:
+      selector:
+        number:
+          min: 10
+          max: 80
+          step: 1
+          unit_of_measurement: mm
+          mode: slider
+    doneness:
+      selector:
+        select:
+          translation_key: doneness
+          options:
+            - blue
+            - rare
+            - medium_rare
+            - medium
+            - medium_well
+            - well_done
+    method:
+      selector:
+        select:
+          translation_key: method
+          options:
+            - pan_sear
+            - grill
+            - reverse_sear
+            - sous_vide
+    flip_style:
+      selector:
+        select:
+          translation_key: flip_style
+          options:
+            - once
+            - frequent
+
+next_step:
+  fields:
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: steak_timer
+
+pause_resume:
+  fields:
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: steak_timer
+
+stop:
+  fields:
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: steak_timer

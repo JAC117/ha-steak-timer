@@ -1,0 +1,15 @@
+{
+  "domain": "steak_timer",
+  "name": "Steak Timer",
+  "codeowners": [
+    "@JAC117"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/JAC117/ha-steak-timer",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/JAC117/ha-steak-timer/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
