@@ -1,5 +1,8 @@
 # 🥩 Steak Timer for Home Assistant
 
+> [!IMPORTANT]
+> **Moved:** This add-on has moved to [JAC117/ha-addons](https://github.com/JAC117/ha-addons) (`steak_timer/`). Add `https://github.com/JAC117/ha-addons` to Home Assistant to get updates.
+
 A Home Assistant app (formerly called an add-on) with its own page in your sidebar. Pick your steak and it tells you exactly what to do and when: fat edge, sear, flip, baste, oven, rest. It counts down each step with a banner, a beep and a vibration, keeps your screen on while you cook, and can follow a meat probe.
 
 | Setting up | Cooking |
